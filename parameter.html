@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="click('one')">first Click</button>
+
+    <button onclick="click('two')">Second Click</button>
+
+    <p id="demo"></p>
+</body>
+
+<script>
+    function click(justClick){
+          if (justClick === 'one'){
+            document.getElementById('demo').innerHTML = 'you Clicked one'
+          }else if(justClick === 'two'){
+            document.getElementById('demo').innerHTML = 'you Clicked two'
+          }
+    }
+
+
+    //let justClick = 'one';
+    //let justClick = 'two';
+</script>
+</html>

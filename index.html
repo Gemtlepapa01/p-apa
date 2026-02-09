@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="business-div">
+            <img src="image/logo.png" class="">
+            <h2>ISHOW</h2>
+        </div>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Products</li>
+        </ul>
+
+        <!-- menu for mobile responsiveness -->
+        <img src="image/icons8_menu_50px_1.png" onclick="opn()" class="opn" id="on">
+
+        <img src="image/icons8_delete_48px_1.png" onclick="cls()" class="cls" id="off">
+        <div class="menu-div" id="menu">
+
+              <li>Home</li>
+              <li>About</li>
+              <li>Product</li>
+            
+        </div>
+
+        <!-- end of menu responsiveness -->
+
+        <div class="cart">
+            <img src="image/cart.png" alt="">
+            <p class="cart-quantity" id="cat">0</p>
+        </div>
+    </header>
+
+    <section class="sect-1">
+        <h2>FASHION COLLECTION</h2>
+        <button class="shop-now">Shop Now</button>
+    </section>
+    <section class="sect-2">
+        <h2 class="out-p">Our Products</h2>
+        <main class="flex-prod">
+            <div class="product-div">
+              <img src="image/himejima.jpg" alt="">
+              <p>Product Price</p>
+              <p>Product Price</p>
+              <button class="add-cart" onclick="addcart('prod1')">Add to Cart</button>
+            </div>
+
+            <div class="product-div">
+              <img src="image/himejima.jpg">
+              <p>Product Price</p>
+              <p>Product Price</p>
+              <button class="add-cart" onclick="addcart('prod2')">Add to Cart</button>
+            </div>
+
+            <div class="product-div">
+              <img src="image/himejima.jpg" alt="">
+              <p>Product Price</p>
+              <p>Product Price</p>
+              <button class="add-cart" onclick="addcart('prod3')">Add to Cart</button>
+            </div>
+
+            <div class="product-div">
+              <img src="image/himejima.jpg" alt="">
+              <p>Product Price</p>
+              <p>Product Price</p>
+              <button class="add-cart" onclick="aadcart('prod4')">Add to Cart</button>
+            </div>
+
+        </main>
+       
+    </section>
+    <footer>
+        <p>copyright&copy;papatechnology</p>
+        <p>All rights Reserved.</p>
+    </footer>
+    
+</body>
+<script src="app.js"></script>
+</html>
